@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RepoLens Dashboard</title>
+</head>
+<body>
+  <div id="dashboard">
+    <h1>RepoLens</h1>
+    <div id="repo-info">
+      Repository: <span id="repo-name">Not loaded</span>
+    </div>
+
+    <!-- Tab Navigation -->
+    <div class="tabs">
+      <button class="tab-button active" data-tab="overview">Overview</button>
+      <button class="tab-button" data-tab="structure">Structure</button>
+      <button class="tab-button" data-tab="contribute">Contribute</button>
+      <button class="tab-button" data-tab="prs">PRs</button>
+    </div>
+
+    <!-- Tab Content -->
+    <div class="tab-content">
+      <div id="overview" class="tab-panel active">
+        <h2>Overview</h2>
+        <p>Placeholder for overview information</p>
+      </div>
+
+      <div id="structure" class="tab-panel">
+        <h2>Structure</h2>
+        <p>Placeholder for code structure analysis</p>
+      </div>
+
+      <div id="contribute" class="tab-panel">
+        <h2>Contribute</h2>
+        <p>Placeholder for contribution hints</p>
+      </div>
+
+      <div id="prs" class="tab-panel">
+        <h2>PRs</h2>
+        <p>Placeholder for pull request suggestions</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
